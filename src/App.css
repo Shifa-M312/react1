@@ -1,0 +1,46 @@
+/* Reset and base styles */
+body {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+/* Full screen container */
+.app-container {
+  width: 100%;
+  height: 100vh; /* full viewport height */
+  display: flex;
+  flex-direction: column;
+  padding: 1rem;
+}
+
+/* Page title */
+.page-title {
+  text-align: center;
+  margin: 20px 0;
+}
+
+/* Empty message */
+.empty-message {
+  text-align: center;
+  color: #888;
+  margin-top: 20px;
+  font-size: 1.2rem;
+}
+
+/* Controls (search, filter, sort) */
+.controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  justify-content: center;
+  margin-bottom: 1rem;
+}
+
+/* Product grid */
+.product-list {
+  flex: 1; /* take remaining space */
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+}
